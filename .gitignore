@@ -1,0 +1,7 @@
+accounts.txt
+results.txt
+checker.log
+config.txt
+*.log
+*.txt
+*.bak
